@@ -1,0 +1,67 @@
+/* A very basic CSS reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set up the body for full height and basic font styles */
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif; /* A safe, default font */
+    background-color: #000;
+    overscroll-behavior: none;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-position: center;
+    border-radius: 15px;
+    
+}
+main{
+    position: fixed;
+    /* overflow: hidden; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+}
+.slider{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2800px;
+    height: 100%;
+    /* background-color: red; */
+}
+.slider-inner{
+    position: absolute;
+    top: 15%;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    /* background-color: red; */
+}
+.item{
+    position: relative;
+    width: 400px;
+    height: 100%;
+    overflow: hidden;
+    /* background-color: blue; */
+}
+
+.img{
+    position: absolute;
+    left: -100px;
+    width: 600px;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    /* filter: grayscale(80%); */
+
+}
